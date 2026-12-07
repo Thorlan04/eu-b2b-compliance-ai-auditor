@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "last_updated": "2026-11-30T14:50:31.992292+00:00",
+  "version": "1.0.9",
+  "last_updated": "2026-12-07T14:35:31.372024+00:00",
   "description": "Base de connaissances et signatures de conformité EU RGPD et AI-Search Readiness (llms.txt, robots.txt AI, trackers)",
   "ai_crawlers": [
     {
